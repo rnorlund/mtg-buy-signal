@@ -41,6 +41,7 @@ Dated, falsifiable PDFs land in [`forecasts/`](forecasts/). Each one was publish
 <!-- FORECAST_TABLE_START -->
 | Date | Forecast |
 |---|---|
+| 2026-12-03 | [PDF](forecasts/2026-12-03/spike_forecast_2026-12-03.pdf) |
 | 2026-12-02 | [PDF](forecasts/2026-12-02/spike_forecast_2026-12-02.pdf) |
 | 2026-12-01 | [PDF](forecasts/2026-12-01/spike_forecast_2026-12-01.pdf) |
 | 2026-11-30 | [PDF](forecasts/2026-11-30/spike_forecast_2026-11-30.pdf) |
@@ -70,7 +71,6 @@ Dated, falsifiable PDFs land in [`forecasts/`](forecasts/). Each one was publish
 | 2026-10-30 | [PDF](forecasts/2026-10-30/spike_forecast_2026-10-30.pdf) |
 | 2026-10-29 | [PDF](forecasts/2026-10-29/spike_forecast_2026-10-29.pdf) |
 | 2026-10-28 | [PDF](forecasts/2026-10-28/spike_forecast_2026-10-28.pdf) |
-| 2026-10-27 | [PDF](forecasts/2026-10-27/spike_forecast_2026-10-27.pdf) |
 <!-- FORECAST_TABLE_END -->
 
 Each PDF: cover with live-headline track-record, three windows × top-20 picks with card images & calibrated probabilities, plus:
